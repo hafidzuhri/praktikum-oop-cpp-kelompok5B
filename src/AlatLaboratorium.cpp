@@ -1,16 +1,24 @@
 #include "AlatLaboratorium.hpp"
 #include <limits>
+#include <iomanip>
+
+
 
 AlatLaboratorium::AlatLaboratorium(string n, string k, int j)
     : nama(n), kategori(k), jumlah(j < 0 ? 0 : j)
 {
 }
 
-void AlatLaboratorium::tampilkanInfo()
+string AlatLaboratorium::getNama() const
 {
-    std::cout << "Nama     : " << nama << '\n';
-    std::cout << "Kategori : " << kategori << '\n';
-    std::cout << "Jumlah   : " << jumlah << '\n';
+    return nama;
+}
+
+void AlatLaboratorium::tampilkanInfo() const
+{
+    std::cout << std::left << std::setw(22) << nama << "| "
+              << std::setw(18) << kategori << "| "
+              << jumlah << '\n';
 }
 
 void AlatLaboratorium::tambahJumlah(int n)
