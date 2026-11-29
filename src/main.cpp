@@ -5,7 +5,7 @@
 #include <cctype>
 #include "AlatLaboratorium.hpp"
 
-// Mengubah string menjadi huruf kecil agar pengecekan duplikat tidak case-sensitive
+
 std::string toLowerCase(const std::string& teks) {
     std::string hasil = teks;
     for (size_t i = 0; i < hasil.length(); ++i) {
@@ -14,7 +14,7 @@ std::string toLowerCase(const std::string& teks) {
     return hasil;
 }
 
-// Mencari indeks alat berdasarkan nama (mengembalikan -1 jika tidak ditemukan)
+
 int cariIndeksAlat(const std::vector<AlatLaboratorium>& daftarAlat, const std::string& namaCari) {
     std::string target = toLowerCase(namaCari);
     for (size_t i = 0; i < daftarAlat.size(); ++i) {
@@ -25,7 +25,7 @@ int cariIndeksAlat(const std::vector<AlatLaboratorium>& daftarAlat, const std::s
     return -1;
 }
 
-// Menampilkan seluruh objek AlatLaboratorium di dalam vector
+
 void tampilkanSemuaAlat(const std::vector<AlatLaboratorium>& daftarAlat) {
    
     std::cout << "               DAFTAR INVENTARIS ALAT LABORATORIUM         \n";
@@ -43,14 +43,14 @@ void tampilkanSemuaAlat(const std::vector<AlatLaboratorium>& daftarAlat) {
    
 }
 
-// Membersihkan buffer input saat pengguna salah memasukkan tipe data angka
+
 void bersihkanBufferInput() {
     std::cin.clear();
     std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 }
 
 int main() {
-    // Koleksi object menggunakan std::vector sesuai studi kasus modul
+    
     std::vector<AlatLaboratorium> daftarAlat;
     daftarAlat.push_back(AlatLaboratorium("Mikroskop", "Optik", 5));
     daftarAlat.push_back(AlatLaboratorium("Tabung Reaksi", "Gelas Kimia", 30));
