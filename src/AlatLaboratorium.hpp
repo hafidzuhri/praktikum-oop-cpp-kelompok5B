@@ -12,7 +12,8 @@ private:
 public:
 	AlatLaboratorium (string n, string k, int j);
 	
-	void tampilkanInfo();
+	string getNama() const;
+	void tampilkanInfo() const;
 	void tambahJumlah(int n);
 	void kurangiJumlah(int n);
 };
