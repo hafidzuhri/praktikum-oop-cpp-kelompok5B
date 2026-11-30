@@ -1,20 +1,103 @@
-# praktikum-oop-c--kelompok5B
-Program C++ pengelola inventaris alat laboratorium dengan konsep OOP. 
-Praktikum Dasar Pemrograman, Kelompok 5B.
 
+# Sistem Inventaris Alat Laboratorium
 
-Pembagian Peran:
-A: Hakim (lead Programer)
-B: Ristya (Implementer)
-C: Yoga (Integrator)
-D: Farel (Tester)
-E: Rafel (Dokumentator)
+Program berbasis konsol (C++) untuk mengelola inventaris alat laboratorium. Proyek ini dikerjakan oleh **Kelompok 5B** sebagai tugas praktikum Pemrograman Berorientasi Objek (OOP).
 
+## Deskripsi Program
 
-README.md berisi: 76
-o Deskripsi program
-o Cara menjalankan
-o Struktur folder
-o Penjelasan class dan method
-o Screenshot output program
-Tugasnya E (dokumentator) 67
+Pendataan alat laboratorium yang dilakukan manual (buku catatan atau lembar kertas) rawan salah hitung, nama alat bisa tercatat ganda, dan stok sulit dipantau. Program ini menyelesaikan masalah tersebut dengan menyimpan data alat di dalam program dan menyediakan menu interaktif untuk:
+
+1. Menampilkan daftar alat beserta kategori dan stoknya.
+2. Menambah alat baru (dengan pengecekan nama kosong dan nama ganda).
+3. Menambah stok alat yang sudah terdaftar.
+4. Mengurangi stok alat (stok tidak boleh menjadi negatif).
+5. Keluar dari program.
+
+Pencarian nama alat tidak membedakan huruf besar dan kecil, dan semua input diperiksa agar program tidak berhenti ketika pengguna salah memasukkan data.
+
+## Pembagian Peran Anggota
+
+| No | Nama | Peran |
+|----|------|-------|
+| 1 | [Nama Anggota 1] | [Peran] |
+| 2 | [Nama Anggota 2] | [Peran] |
+| 3 | [Nama Anggota 3] | [Peran] |
+| 4 | [Nama Anggota 4] | Tester |
+| 5 | [Nama Anggota 5] | Dokumentator |
+| 6 | [Nama Anggota 6] | Integrator |
+
+## Struktur Direktori
+
+```
+praktikum-oop-cpp-kelompok5B/
+├── docs/
+│   ├── class_diagram.png
+│   └── output_program.png
+├── AlatLaboratorium.hpp
+├── AlatLaboratorium.cpp
+├── main.cpp
+└── README.md
+```
+
+| File | Fungsi |
+|------|--------|
+| `AlatLaboratorium.hpp` | Deklarasi class `AlatLaboratorium` (atribut dan method) |
+| `AlatLaboratorium.cpp` | Implementasi method class `AlatLaboratorium` |
+| `main.cpp` | Program utama: menu, input pengguna, dan pengelolaan daftar alat |
+| `docs/` | Dokumentasi berupa gambar class diagram dan screenshot output |
+
+## Penjelasan Class `AlatLaboratorium`
+
+Class ini merepresentasikan satu jenis alat di laboratorium. Semua atribut bersifat `private` sehingga hanya bisa diubah lewat method milik class (enkapsulasi).
+
+### Atribut
+
+| Atribut | Tipe Data | Akses | Keterangan |
+|---------|-----------|-------|------------|
+| `nama` | `string` | private | Nama alat, misalnya "Mikroskop" |
+| `kategori` | `string` | private | Kategori alat, misalnya "Optik" |
+| `jumlah` | `int` | private | Jumlah stok alat yang tersedia |
+
+### Method
+
+| Method | Parameter | Return | Keterangan |
+|--------|-----------|--------|------------|
+| `AlatLaboratorium` (constructor) | `string n`, `string k`, `int j` | - | Mengisi nama, kategori, dan jumlah. Jika `j` negatif, jumlah diset menjadi 0 |
+| `getNama() const` | - | `string` | Mengembalikan nama alat |
+| `tampilkanInfo() const` | - | `void` | Menampilkan nama, kategori, dan stok dalam satu baris tabel |
+| `tambahJumlah` | `int n` | `void` | Menambah stok sebanyak `n`. Ditolak jika `n <= 0` atau penambahan membuat nilai `int` melebihi batas |
+| `kurangiJumlah` | `int n` | `void` | Mengurangi stok sebanyak `n`. Ditolak jika `n <= 0` atau `n` lebih besar dari stok saat ini |
+
+## Cara Compile dan Menjalankan
+
+Pastikan compiler `g++` sudah terpasang, lalu jalankan perintah berikut dari folder utama proyek.
+
+**Compile**
+
+```bash
+g++ main.cpp AlatLaboratorium.cpp -o inventaris
+```
+
+**Jalankan**
+
+Linux / macOS:
+
+```bash
+./inventaris
+```
+
+Windows:
+
+```bash
+inventaris.exe
+```
+
+Program berisi tiga data awal (Mikroskop, Tabung Reaksi, Multimeter). Ikuti menu yang tampil di layar dan pilih angka 1 sampai 5.
+
+## Class Diagram
+
+![Class Diagram AlatLaboratorium](docs/class_diagram.png)
+
+## Screenshot Output Program
+
+![Output Program]()
