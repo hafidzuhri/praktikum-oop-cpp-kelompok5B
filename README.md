@@ -100,4 +100,6 @@ Program berisi tiga data awal (Mikroskop, Tabung Reaksi, Multimeter). Ikuti menu
 
 ## Screenshot Output Program
 
-![Output Program]()
+![Output Program Kurangi Stock](https://raw.githubusercontent.com/Curvil/praktikum-oop-c--kelompok8C/e8ddc70d7fede6e819b8448db3807111b0d238d1/assets/hasil-uji-kurangi-stok.jpg)
+
+![Output Program Tambah Stock](https://raw.githubusercontent.com/Curvil/praktikum-oop-c--kelompok8C/272273ba65e6a1abb6c93865cb7589b3c8bb6cc7/assets/uji-tambah-alat-dan-stok.jpg)
