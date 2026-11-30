@@ -96,7 +96,7 @@ Program berisi tiga data awal (Mikroskop, Tabung Reaksi, Multimeter). Ikuti menu
 
 ## Class Diagram
 
-![Class Diagram AlatLaboratorium]((https://docs.google.com/document/d/1mVMmikD_pYrhz8Ik7aJA7y69hbwH4yozTXZ70wis0Hk/edit?usp=sharing))
+![Class Diagram AlatLaboratorium](https://docs.google.com/document/d/1mVMmikD_pYrhz8Ik7aJA7y69hbwH4yozTXZ70wis0Hk/edit?usp=sharing)
 
 ## Screenshot Output Program
 
