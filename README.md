@@ -19,12 +19,11 @@ Pencarian nama alat tidak membedakan huruf besar dan kecil, dan semua input dipe
 
 | No | Nama | Peran |
 |----|------|-------|
-| 1 | [Nama Anggota 1] | [Peran] |
-| 2 | [Nama Anggota 2] | [Peran] |
-| 3 | [Nama Anggota 3] | [Peran] |
-| 4 | [Nama Anggota 4] | Tester |
-| 5 | [Nama Anggota 5] | Dokumentator |
-| 6 | [Nama Anggota 6] | Integrator |
+| 1 | M Hafidz Zuhri Al Hakimi | Lead Programer |
+| 2 | M. Amaristya Ardhita     | Implementer    |
+| 3 | Farelino Yudhika Pallevi | Tester         |
+| 4 | Ahmad Rafel Raditya      | Dokumentator   |
+| 5 | Agus Prayoga Adi Wijaya  | Integrator     |
 
 ## Struktur Direktori
 
